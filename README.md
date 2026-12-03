@@ -38,6 +38,7 @@ These run **offline / pre-ship**: you bring a dataset (or a benchmark) and get s
 | [simple-evals](https://github.com/openai/simple-evals) | ⭐4k | OSS | Python | you want **transparent reference implementations** of MMLU/MATH/GPQA to read and copy | 🟡 |
 | [promptbench](https://github.com/microsoft/promptbench) | ⭐2k | OSS | Python | you want to **stress-test prompt robustness** / adversarial perturbations (Microsoft) | 🟡 |
 | [evaluate](https://github.com/huggingface/evaluate) | ⭐2k | OSS | Python | you just need **standard NLP metrics** (BLEU/ROUGE/…) as a library | 🟡 |
+| [keptproof](https://github.com/amirttl-star/Keptproofmh) | ⭐0 | OSS | Python | you need paired risk and non-crisis scenarios and human-reviewed release comparisons for mental health AI (public alpha; not clinically validated) | 🟢 |
 
 ## Observability & eval platforms
 
