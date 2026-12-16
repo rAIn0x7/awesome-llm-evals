@@ -55,6 +55,7 @@ Pick these when you need to eval **in production**: trace real traffic, run eval
 | [relari-ai/continuous-eval](https://github.com/relari-ai/continuous-eval) | ⭐0.5k | OSS | you want **pipeline-level metrics** for RAG/agent chains (no release since Jan 2025) | 🟡 |
 | [Athina AI](https://github.com/athina-ai/athina-evals) | n/a | OSS SDK + SaaS | you want a **library-first eval SDK** with an optional hosted dashboard | 🟢 |
 | **Braintrust** ([autoevals](https://github.com/braintrustdata/autoevals) OSS) | n/a | SaaS | you want a **polished hosted playground** and can live with SaaS | 🟢 |
+| [NeoMundi](https://neomundi.io/pilots-use-cases/#one-measure-three-results) | n/a | OSS SDK + SaaS | you want to reuse a runtime observation in a reference-based evaluation and link it to signed evidence | 🟢 |
 
 `n/a` = SaaS-first, no single canonical star-ranked repo. Braintrust's `autoevals` scorers are OSS; the platform is SaaS.
 
